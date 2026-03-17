@@ -1,0 +1,16 @@
+{
+  "name": "jp-eugene-intro",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/app.css --minify",
+    "lint": "node ./scripts/lint.mjs",
+    "preview": "node ./scripts/preview.mjs",
+    "test": "node ./scripts/test.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.4",
+    "tailwindcss": "^4.1.4"
+  }
+}
